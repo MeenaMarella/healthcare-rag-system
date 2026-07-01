@@ -97,9 +97,8 @@ These changes significantly improved the consistency and accuracy of responses.
 - Add support for larger datasets and streaming data  
 - Experiment with different embedding models  
 - Improve evaluation metrics for response accuracy  
-- Deploy as an API-based service  
+ 
 
 ---
 
-## Repository Status
-This is an ongoing project focused on exploring practical applications of RAG systems in real-world domains like healthcare.
+
